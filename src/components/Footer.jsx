@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Car, Phone, Mail, MapPin, Instagram, ExternalLink } from 'lucide-react';
+import { Car, Phone, Mail, MapPin, Instagram, MessageCircle } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
+import { buildQuickWhatsAppUrl } from '../utils/whatsapp';
 
 const QUICK_LINKS = [
   { label: 'Home', to: '/' },
@@ -69,13 +70,13 @@ export default function Footer() {
                 <span>{BUSINESS_INFO.instagramHandle}</span>
               </a>
               <a
-                href={BUSINESS_INFO.googleBusinessUrl}
+                href={buildQuickWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-xs font-semibold text-white transition-colors"
               >
-                <span>Google Profile</span>
-                <ExternalLink className="w-3.5 h-3.5 text-gold-400" />
+                <MessageCircle className="w-3.5 h-3.5 text-gold-400" />
+                <span>WhatsApp</span>
               </a>
             </div>
           </div>

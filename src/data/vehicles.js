@@ -3,7 +3,6 @@
  * ---------------------------------------------------------------------------
  * Edit per-km rates, day rents, driver allowances, seating, or availability
  * here. All vehicle cards, filters, and booking dropdowns read from this file.
- * Reference rates are aligned with https://nanitravelstirupati.com/fleet/
  * Note: Toll gates, state permits, hill parking, and night-halt charges are
  * confirmed clearly on WhatsApp/phone before trip start.
  */

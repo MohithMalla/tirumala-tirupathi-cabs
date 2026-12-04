@@ -177,12 +177,12 @@ export default function ContactSection() {
                   Korlagunta, Maruthi Nagar, Tirupati
                 </span>
                 <a
-                  href={BUSINESS_INFO.googleBusinessUrl}
+                  href={BUSINESS_INFO.googleMapsDirectionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-bold text-gold-400 hover:underline"
                 >
-                  <span>Open Google Profile</span>
+                  <span>Get Directions</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>

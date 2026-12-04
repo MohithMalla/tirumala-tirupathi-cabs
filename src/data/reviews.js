@@ -1,11 +1,9 @@
 /**
- * GOOGLE BUSINESS PROFILE REVIEWS CONFIGURATION
+ * VERIFIED CUSTOMER REVIEWS CONFIGURATION
  * ---------------------------------------------------------------------------
- * Per project guidelines: NEVER fabricate customer names, ratings, or quotes.
- * Add only genuine, verified reviews copied from the official Google Business
- * Profile (https://share.google/CXINyb4yFCr3zYlog) into the array below.
- * When this array is empty, the website displays the live verified Google
- * Business Profile verification & direct review portal card.
+ * Add only genuine, verified customer reviews into the array below.
+ * When this array is empty, the website displays the direct customer
+ * feedback & Instagram community card without any fabricated testimonials.
  */
 
 export const VERIFIED_GOOGLE_REVIEWS = [

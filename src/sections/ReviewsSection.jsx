@@ -1,9 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, MapPin, ShieldCheck, Instagram, Star } from 'lucide-react';
+import { MapPin, ShieldCheck, Instagram, Star, MessageCircle, Phone } from 'lucide-react';
 import SectionHeader from '../components/SectionHeader';
 import { VERIFIED_GOOGLE_REVIEWS } from '../data/reviews';
 import { BUSINESS_INFO } from '../data/business';
+import { buildQuickWhatsAppUrl } from '../utils/whatsapp';
 
 export default function ReviewsSection() {
   const hasVerifiedReviews = VERIFIED_GOOGLE_REVIEWS.length > 0;
@@ -12,9 +13,9 @@ export default function ReviewsSection() {
     <section id="reviews" className="py-16 sm:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="Customer Reviews"
-          title="Verified Google Business Profile & Traveller Feedback"
-          subtitle="We value authentic customer feedback. View real traveller reviews and ratings directly on our official Google Business Profile."
+          eyebrow="Traveller Trust & Updates"
+          title="Authentic Travel Service in Tirupati"
+          subtitle="We only publish genuine customer feedback. Connect with us directly via WhatsApp, phone, or Instagram to view trip updates and share your experience."
         />
 
         {hasVerifiedReviews ? (
@@ -53,14 +54,13 @@ export default function ReviewsSection() {
               <div className="space-y-3 max-w-xl">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/30 text-gold-400 text-xs font-bold">
                   <ShieldCheck className="w-4 h-4" />
-                  <span>Authentic Google Reviews Only</span>
+                  <span>Zero Fabricated Reviews</span>
                 </div>
                 <h3 className="font-display text-xl sm:text-2xl font-bold">
-                  Check Real Customer Reviews on Google
+                  Travel With {BUSINESS_INFO.name}
                 </h3>
                 <p className="text-sm text-slate-300 leading-relaxed">
-                  To keep our feedback 100% authentic, we link directly to our verified{' '}
-                  <strong className="text-white">{BUSINESS_INFO.name}</strong> Google Business Profile rather than displaying unverified quotes. Read traveller experiences or share your own review after your trip.
+                  We believe in transparent service rather than unverified testimonials. Follow our latest Tirupati &amp; Tirumala travel updates on Instagram or reach our dispatch desk directly for trip assistance and feedback.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-slate-300 pt-1">
                   <MapPin className="w-4 h-4 text-gold-400 shrink-0" />
@@ -70,13 +70,13 @@ export default function ReviewsSection() {
 
               <div className="flex flex-col gap-3 shrink-0">
                 <a
-                  href={BUSINESS_INFO.googleBusinessUrl}
+                  href={buildQuickWhatsAppUrl('Hello TIRUMALA TIRUPATI CABS, I would like to enquire about a cab booking.')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-md transition-colors"
                 >
-                  <span>View Google Business Profile</span>
-                  <ExternalLink className="w-4 h-4" />
+                  <MessageCircle className="w-4 h-4" />
+                  <span>Chat on WhatsApp</span>
                 </a>
                 <a
                   href={BUSINESS_INFO.instagramUrl}
@@ -86,6 +86,13 @@ export default function ReviewsSection() {
                 >
                   <Instagram className="w-4 h-4 text-gold-400" />
                   <span>Follow {BUSINESS_INFO.instagramHandle}</span>
+                </a>
+                <a
+                  href={BUSINESS_INFO.telLink}
+                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-semibold text-slate-200 hover:text-gold-400 transition-colors"
+                >
+                  <Phone className="w-3.5 h-3.5 text-gold-400" />
+                  <span>Call +91 {BUSINESS_INFO.phoneDisplay}</span>
                 </a>
               </div>
             </div>

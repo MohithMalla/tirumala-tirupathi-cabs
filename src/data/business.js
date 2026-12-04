@@ -15,7 +15,6 @@ export const BUSINESS_INFO = {
     '20/1/440-B, SK Down Masjid Street, Korlagunta, Maruthi Nagar, Tirupati, Andhra Pradesh, India.',
   instagramUrl: 'https://www.instagram.com/tirumalatirupati_cabs/',
   instagramHandle: '@tirumalatirupati_cabs',
-  googleBusinessUrl: 'https://share.google/CXINyb4yFCr3zYlog',
   // Google Maps embed pointing to verified Tirupati office locality (Korlagunta, Maruthi Nagar)
   googleMapsEmbedUrl:
     'https://maps.google.com/maps?q=SK+Down+Masjid+Street+Korlagunta+Maruthi+Nagar+Tirupati+Andhra+Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed',

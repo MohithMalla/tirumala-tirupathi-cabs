@@ -1,8 +1,7 @@
 /**
  * TOUR PACKAGES CONFIGURATION
  * ---------------------------------------------------------------------------
- * Reference routes and starting per-vehicle prices verified against
- * https://nanitravelstirupati.com/tour-packages/
+ * Standard pilgrimage circuits and starting per-vehicle tariffs.
  * Where vehicle-specific or custom multi-day pricing applies, display
  * "Contact for Best Price".
  */
