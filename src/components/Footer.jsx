@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Car, Phone, Mail, MapPin, Instagram, MessageCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, Instagram, MessageCircle } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
 import { buildQuickWhatsAppUrl } from '../utils/whatsapp';
 
@@ -40,9 +40,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shrink-0">
-                <Car className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <div className="w-14 h-14 rounded-2xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
+                <img
+                  src="/images/logo.png"
+                  alt="TIRUMALA TIRUPATI CABS Logo"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
                 <span className="block font-display font-extrabold text-base text-white tracking-tight">

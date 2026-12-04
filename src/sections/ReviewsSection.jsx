@@ -52,13 +52,24 @@ export default function ReviewsSection() {
           >
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div className="space-y-3 max-w-xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/30 text-gold-400 text-xs font-bold">
-                  <ShieldCheck className="w-4 h-4" />
-                  <span>Zero Fabricated Reviews</span>
+                <div className="flex items-center gap-3.5">
+                  <div className="w-14 h-14 rounded-2xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
+                    <img
+                      src="/images/logo.png"
+                      alt="TIRUMALA TIRUPATI CABS Logo"
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div>
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/30 text-gold-400 text-xs font-bold mb-1">
+                      <ShieldCheck className="w-4 h-4" />
+                      <span>Zero Fabricated Reviews</span>
+                    </div>
+                    <h3 className="font-display text-xl sm:text-2xl font-bold">
+                      Travel With {BUSINESS_INFO.name}
+                    </h3>
+                  </div>
                 </div>
-                <h3 className="font-display text-xl sm:text-2xl font-bold">
-                  Travel With {BUSINESS_INFO.name}
-                </h3>
                 <p className="text-sm text-slate-300 leading-relaxed">
                   We believe in transparent service rather than unverified testimonials. Follow our latest Tirupati &amp; Tirumala travel updates on Instagram or reach our dispatch desk directly for trip assistance and feedback.
                 </p>

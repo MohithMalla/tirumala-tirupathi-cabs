@@ -45,17 +45,26 @@ export default function BookingModal({ isOpen, onClose, selectedVehicle, selecte
           >
             {/* Modal Header */}
             <div className="bg-navy-900 text-white px-6 py-5 flex items-start justify-between gap-4">
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 uppercase tracking-wider mb-1">
-                  <ShieldCheck className="w-4 h-4" />
-                  {BUSINESS_INFO.name}
+              <div className="flex items-center gap-3.5">
+                <div className="w-12 h-12 rounded-2xl bg-white p-1 flex items-center justify-center shadow-sm shrink-0">
+                  <img
+                    src="/images/logo.png"
+                    alt="TIRUMALA TIRUPATI CABS Logo"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
-                <h2 id="booking-modal-title" className="font-display text-xl sm:text-2xl font-bold">
-                  Book Your Tirupati &amp; Tirumala Cab
-                </h2>
-                <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                  Share your journey details to send an instant WhatsApp booking enquiry.
-                </p>
+                <div>
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 uppercase tracking-wider mb-0.5">
+                    <ShieldCheck className="w-3.5 h-3.5" />
+                    {BUSINESS_INFO.name}
+                  </div>
+                  <h2 id="booking-modal-title" className="font-display text-lg sm:text-xl font-bold">
+                    Book Your Tirupati &amp; Tirumala Cab
+                  </h2>
+                  <p className="text-xs text-slate-300 mt-0.5">
+                    Share your journey details to send an instant WhatsApp booking enquiry.
+                  </p>
+                </div>
               </div>
               <button
                 type="button"

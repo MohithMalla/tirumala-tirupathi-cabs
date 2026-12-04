@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { Menu, X, Phone, Car, MapPin } from 'lucide-react';
+import { Menu, X, Phone, MapPin } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
 
 const NAV_ITEMS = [
@@ -126,9 +126,11 @@ export default function Navbar({ onOpenBooking }) {
           onClick={() => handleNavClick(NAV_ITEMS[0])}
           className="flex items-center gap-2.5 text-left group focus:outline-none"
         >
-          <div className="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shadow-sm group-hover:bg-royal-700 transition-colors shrink-0">
-            <Car className="w-5 h-5" />
-          </div>
+          <img
+            src="/images/logo.png"
+            alt="TIRUMALA TIRUPATI CABS Logo"
+            className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-xl shrink-0"
+          />
           <div className="leading-tight">
             <span className="block font-display font-extrabold text-sm sm:text-base tracking-tight text-navy-900">
               TIRUMALA TIRUPATI CABS
